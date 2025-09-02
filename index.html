@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CrestRide - Fast, Safe & Affordable Rides</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #333;
+    }
+
+    /* Header */
+    header{
+      background: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+}
+    .logo {
+  height: 150px;  /* adjust to fit header nicely */
+  width: auto;   /* keep proportions */
+  color: #008080;
+}
+
+    header h1 {
+      color: #008080;
+      margin: 0;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #008080;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(rgba(0,128,128,0.7), rgba(0,128,128,0.7)),
+                  url('https://images.unsplash.com/photo-1585421514284-efb74c2b1d5e?auto=format&fit=crop&w=1500&q=80');
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+      text-align: left;
+      padding: 120px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .hero button {
+      background: #fff;
+      color: #008080;
+      border: none;
+      padding: 15px 30px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .hero button:hover {
+      background: #f1f1f1;
+    }
+
+    /* Booking Card inside hero */
+    .booking {
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+      width: 350px;
+    }
+
+    .booking h2 {
+      color: #008080;
+      margin-bottom: 20px;
+      font-size: 22px;
+    }
+
+    .booking label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .booking input, 
+    .booking select {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    .booking button {
+      width: 100%;
+      background: #008080;
+      color: #fff;
+      padding: 14px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .booking button:hover {
+      background: #006666;
+    }
+
+    /* Features */
+    .features {
+      display: flex;
+      justify-content: space-around;
+      padding: 60px 20px;
+      text-align: center;
+      background: #f9f9f9;
+    }
+
+    .features div {
+      max-width: 250px;
+    }
+
+    .features h3 {
+      color: #008080;
+    }
+
+    /* Footer */
+    footer {
+      background: #008080;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <img src="crestride..png" alt="CrestRide Logo" class="logo">
+  <nav>
+    <a href="#">Home</a>
+    <a href="#book">Book a Ride</a>
+    <a href="#">About Us</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+
+
+  <!-- Hero + Booking -->
+  <section class="hero">
+    <div>
+      <h2>Tricycles & Bikes<br>at Your Fingertips</h2>
+      <p>Fast, safe and affordable rides across your city.</p>
+      <a href="#book"><button>Book a Ride</button></a>
+    </div>
+
+    <!-- Booking Form Card -->
+    <div id="book" class="booking">
+      <h2>Book Your Ride</h2>
+      <form onsubmit="alert('Ride request sent! (demo only)'); return false;">
+        <label for="pickup">Pickup Location</label>
+        <input type="text" id="pickup" name="pickup" placeholder="Enter pickup location" required>
+
+        <label for="destination">Destination</label>
+        <input type="text" id="destination" name="destination" placeholder="Enter destination" required>
+
+        <label for="rideType">Choose Ride</label>
+        <select id="rideType" name="rideType">
+          <option value="bike">Bike</option>
+          <option value="tricycle">Tricycle</option>
+        </select>
+
+        <button type="submit">Request Ride</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <div>
+      <h3>Affordable</h3>
+      <p>Low-cost rides for daily commuting.</p>
+    </div>
+    <div>
+      <h3>Safe</h3>
+      <p>Trusted drivers with verified profiles.</p>
+    </div>
+    <div>
+      <h3>Fast</h3>
+      <p>Get a ride in minutes with real-time tracking.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 CrestRide. All rights reserved.</p>
+  </footer>
+</body>
+</html>
